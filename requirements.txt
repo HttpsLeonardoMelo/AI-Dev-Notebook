@@ -1,0 +1,19 @@
+# Core
+jupyter
+ipykernel
+nbformat
+python-dotenv
+
+# ML utils (didáticos)
+scikit-learn
+
+# LLM & RAG
+openai>=1.0.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+faiss-cpu
+chromadb
+
+# Agents (opcionais)
+crewai>=0.28.10
+pyautogen>=0.2.0
