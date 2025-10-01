@@ -1,2 +1,0 @@
-A IA generativa pode acelerar a criação de conteúdo e auxiliar desenvolvedores.
-RAG combina busca vetorial com geração de respostas contextualizadas.

@@ -1,0 +1,36 @@
+{
+  "mlb_classes_": [
+    "amarela",
+    "laranja",
+    "marrom",
+    "roxa",
+    "verde",
+    "vermelha"
+  ],
+  "one_hot_columns": [
+    "shape_alongada",
+    "shape_cilíndrica",
+    "shape_cônica",
+    "shape_esférica",
+    "shape_ovóide",
+    "size_grande",
+    "size_médio",
+    "size_pequeno"
+  ],
+  "feature_order": [
+    "color_amarela",
+    "color_laranja",
+    "color_marrom",
+    "color_roxa",
+    "color_verde",
+    "color_vermelha",
+    "shape_alongada",
+    "shape_cilíndrica",
+    "shape_cônica",
+    "shape_esférica",
+    "shape_ovóide",
+    "size_grande",
+    "size_médio",
+    "size_pequeno"
+  ]
+}
