@@ -149,6 +149,20 @@ Thumbs.db
 *.hdf5
 *.model
 
+# .NET build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+.vs/
+
+# PyTorch/ML binaries
+*.so
+torch_*.dll
+cuda_*.dll
+
 # Data files (uncomment if you don't want to track data)
 # *.csv
 # *.json
