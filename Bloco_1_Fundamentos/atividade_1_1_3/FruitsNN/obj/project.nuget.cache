@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "ooexhp1eSME=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\AI-Dev-Notebook\\Bloco_1_Fundamentos\\atividade_1_1_3\\FruitsNN\\FruitsNN.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\leona\\.nuget\\packages\\google.protobuf\\3.21.9\\google.protobuf.3.21.9.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\libtorch-cpu\\1.13.0.1\\libtorch-cpu.1.13.0.1.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\libtorch-cpu-linux-x64\\1.13.0.1\\libtorch-cpu-linux-x64.1.13.0.1.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\libtorch-cpu-osx-x64\\1.13.0.1\\libtorch-cpu-osx-x64.1.13.0.1.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\libtorch-cpu-win-x64\\1.13.0.1\\libtorch-cpu-win-x64.1.13.0.1.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\sharpziplib\\1.4.0\\sharpziplib.1.4.0.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\skiasharp\\2.88.3\\skiasharp.2.88.3.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.3\\skiasharp.nativeassets.macos.2.88.3.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.3\\skiasharp.nativeassets.win32.2.88.3.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\torchsharp\\0.99.6\\torchsharp.0.99.6.nupkg.sha512",
+    "C:\\Users\\leona\\.nuget\\packages\\torchsharp-cpu\\0.99.6\\torchsharp-cpu.0.99.6.nupkg.sha512"
+  ],
+  "logs": []
+}

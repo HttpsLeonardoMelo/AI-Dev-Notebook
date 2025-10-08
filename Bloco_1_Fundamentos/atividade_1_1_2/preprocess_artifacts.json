@@ -1,6 +1,7 @@
 {
   "mlb_classes_": [
     "amarela",
+    "amarelo",
     "laranja",
     "marrom",
     "roxa",
@@ -12,6 +13,7 @@
     "shape_cilíndrica",
     "shape_cônica",
     "shape_esférica",
+    "shape_oval",
     "shape_ovóide",
     "size_grande",
     "size_médio",
@@ -19,6 +21,7 @@
   ],
   "feature_order": [
     "color_amarela",
+    "color_amarelo",
     "color_laranja",
     "color_marrom",
     "color_roxa",
@@ -28,6 +31,7 @@
     "shape_cilíndrica",
     "shape_cônica",
     "shape_esférica",
+    "shape_oval",
     "shape_ovóide",
     "size_grande",
     "size_médio",

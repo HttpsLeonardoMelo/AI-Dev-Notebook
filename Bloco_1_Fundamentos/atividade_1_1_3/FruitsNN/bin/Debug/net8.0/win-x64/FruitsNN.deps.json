@@ -1,0 +1,213 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {},
+    ".NETCoreApp,Version=v8.0/win-x64": {
+      "FruitsNN/1.0.0": {
+        "dependencies": {
+          "TorchSharp-cpu": "0.99.6"
+        },
+        "runtime": {
+          "FruitsNN.dll": {}
+        }
+      },
+      "Google.Protobuf/3.21.9": {
+        "runtime": {
+          "lib/net5.0/Google.Protobuf.dll": {
+            "assemblyVersion": "3.21.9.0",
+            "fileVersion": "3.21.9.0"
+          }
+        }
+      },
+      "libtorch-cpu/1.13.0.1": {
+        "dependencies": {
+          "libtorch-cpu-linux-x64": "1.13.0.1",
+          "libtorch-cpu-osx-x64": "1.13.0.1",
+          "libtorch-cpu-win-x64": "1.13.0.1"
+        }
+      },
+      "libtorch-cpu-linux-x64/1.13.0.1": {},
+      "libtorch-cpu-osx-x64/1.13.0.1": {},
+      "libtorch-cpu-win-x64/1.13.0.1": {
+        "native": {
+          "runtimes/win-x64/native/asmjit.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/c10.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/fbgemm.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libiomp5md.dll": {
+            "fileVersion": "5.0.2022.128"
+          },
+          "runtimes/win-x64/native/libiompstubs5md.dll": {
+            "fileVersion": "5.0.2022.128"
+          },
+          "runtimes/win-x64/native/torch.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/torch_cpu.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/torch_global_deps.dll": {
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/uv.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SharpZipLib/1.4.0": {
+        "runtime": {
+          "lib/net6.0/ICSharpCode.SharpZipLib.dll": {
+            "assemblyVersion": "1.4.0.12",
+            "fileVersion": "1.4.0.12"
+          }
+        }
+      },
+      "SkiaSharp/2.88.3": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "2.88.3",
+          "SkiaSharp.NativeAssets.macOS": "2.88.3"
+        },
+        "runtime": {
+          "lib/net6.0/SkiaSharp.dll": {
+            "assemblyVersion": "2.88.0.0",
+            "fileVersion": "2.88.3.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/2.88.3": {},
+      "SkiaSharp.NativeAssets.Win32/2.88.3": {
+        "native": {
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "System.Memory/4.5.5": {},
+      "TorchSharp/0.99.6": {
+        "dependencies": {
+          "Google.Protobuf": "3.21.9",
+          "SharpZipLib": "1.4.0",
+          "SkiaSharp": "2.88.3",
+          "System.Memory": "4.5.5"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/TorchSharp.dll": {
+            "assemblyVersion": "0.99.6.0",
+            "fileVersion": "0.99.6.0"
+          }
+        },
+        "native": {
+          "runtimes/win-x64/native/LibTorchSharp.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "TorchSharp-cpu/0.99.6": {
+        "dependencies": {
+          "TorchSharp": "0.99.6",
+          "libtorch-cpu": "1.13.0.1"
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FruitsNN/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Google.Protobuf/3.21.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OTpFujTgkmqMLbg3KT7F/iuKi1rg6s5FCS2M9XcVLDn40zL8wgXm37CY/F6MeOEXKjdcnXGCN/h7oyMkVydVsg==",
+      "path": "google.protobuf/3.21.9",
+      "hashPath": "google.protobuf.3.21.9.nupkg.sha512"
+    },
+    "libtorch-cpu/1.13.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eGSJMtO2ZdjMBZb5Ijw01ULZ2eiDVOon4VZV5Bto0AKXxBtX6grdQGWE5Tg15uWcpESM3IdROl8Fr5mROGB1Cg==",
+      "path": "libtorch-cpu/1.13.0.1",
+      "hashPath": "libtorch-cpu.1.13.0.1.nupkg.sha512"
+    },
+    "libtorch-cpu-linux-x64/1.13.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kIzq7xwBm7bHV4XgCF79+tgSNKCs9EeSrdz30fgV0JULDOxId/dcbdjy+PNfVUMzJx/WRP+GPDzXPDf026Tv+A==",
+      "path": "libtorch-cpu-linux-x64/1.13.0.1",
+      "hashPath": "libtorch-cpu-linux-x64.1.13.0.1.nupkg.sha512"
+    },
+    "libtorch-cpu-osx-x64/1.13.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jQZgLNaCFAI4lxnlyoFcMqsZicZblj8Y/etLdCYN7UBT9EQ8Ru5k0YTxv1vZXQOZoweIfWcZnZI5OZo/74paoQ==",
+      "path": "libtorch-cpu-osx-x64/1.13.0.1",
+      "hashPath": "libtorch-cpu-osx-x64.1.13.0.1.nupkg.sha512"
+    },
+    "libtorch-cpu-win-x64/1.13.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6e0KcIwLSZ9vhEQTNhBQ+WD+ICLxuTwsIVZqQFxnz3Hv4wxeLVngmzdSe5yco/hFXSRW5v51YQEydJZkZHDU/w==",
+      "path": "libtorch-cpu-win-x64/1.13.0.1",
+      "hashPath": "libtorch-cpu-win-x64.1.13.0.1.nupkg.sha512"
+    },
+    "SharpZipLib/1.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CdkbBSPIpHD8xBlu+8kDJiqc1Tf9iV89BObnqcvEbwysXSj5h1MfaeLgeeaxPZmi7CTJO8FDofBBNxBW0Vml7A==",
+      "path": "sharpziplib/1.4.0",
+      "hashPath": "sharpziplib.1.4.0.nupkg.sha512"
+    },
+    "SkiaSharp/2.88.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GG8X3EdfwyBfwjl639UIiOVOKEdeoqDgYrz0P1MUCnefXt9cofN+AK8YB/v1+5cLMr03ieWCQdDmPqnFIzSxZw==",
+      "path": "skiasharp/2.88.3",
+      "hashPath": "skiasharp.2.88.3.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/2.88.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CEbWAXMGFkPV3S1snBKK7jEG3+xud/9kmSAhu0BEUKKtlMdxx+Qal0U9bntQREM9QpqP5xLWZooodi8IlV8MEg==",
+      "path": "skiasharp.nativeassets.macos/2.88.3",
+      "hashPath": "skiasharp.nativeassets.macos.2.88.3.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/2.88.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MU4ASL8VAbTv5vSw1PoiWjjjpjtGhWtFYuJnrN4sNHFCePb2ohQij9JhSdqLLxk7RpRtWPdV93fbA53Pt+J0yw==",
+      "path": "skiasharp.nativeassets.win32/2.88.3",
+      "hashPath": "skiasharp.nativeassets.win32.2.88.3.nupkg.sha512"
+    },
+    "System.Memory/4.5.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XIWiDvKPXaTveaB7HVganDlOCRoj03l+jrwNvcge/t8vhGYKvqV+dMv6G4SAX2NoNmN0wZfVPTAlFwZcZvVOUw==",
+      "path": "system.memory/4.5.5",
+      "hashPath": "system.memory.4.5.5.nupkg.sha512"
+    },
+    "TorchSharp/0.99.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-boyErx6VNBScbtma7nv3mrLlZ53zVeDIw1REuUh1w264UixpQfuUtk/MVaOdD05svVkhfedpsXSqcdYU1NEcBA==",
+      "path": "torchsharp/0.99.6",
+      "hashPath": "torchsharp.0.99.6.nupkg.sha512"
+    },
+    "TorchSharp-cpu/0.99.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-q38gCTpyBewh0SBzxuJ1x4aNwCMiLHFZuk0F0wauSSLn43aThStmzqXj0Qwnqt1ZSFXn8GfsiWxxXpUUano63Q==",
+      "path": "torchsharp-cpu/0.99.6",
+      "hashPath": "torchsharp-cpu.0.99.6.nupkg.sha512"
+    }
+  }
+}
