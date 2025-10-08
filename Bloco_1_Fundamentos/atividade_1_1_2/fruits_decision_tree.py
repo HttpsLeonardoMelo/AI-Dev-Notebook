@@ -57,9 +57,9 @@ FRUITS = [
     Fruit("uva",     ["roxa", "verde"],      "esférica",  "pequeno"),
     Fruit("laranja", ["laranja"],            "esférica",  "médio"),
     Fruit("pera",    ["verde", "amarela"],   "alongada",  "médio"),
-    Fruit("abacaxi", ["amarela", "marrom"],  "cilíndrica","grande"),
+    Fruit("abacaxi", ["amarelo", "marrom"],  "cilíndrica","grande"),
     Fruit("morango", ["vermelha"],           "cônica",    "pequeno"),
-    Fruit("kiwi",    ["marrom", "verde"],    "esférica",   "pequeno"),
+    Fruit("kiwi",    ["marrom", "verde"],    "oval",      "pequeno"),
 ]
 
 def build_dataframe() -> pd.DataFrame:
